@@ -3,7 +3,7 @@ import { Container } from "@/components/layout/container";
 import { SectionHead } from "@/components/sections/section-head";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { MagicCard } from "@/components/ui/magic-card";
-import { services, type Service } from "@/content/site";
+import { serviceList, services, type Service } from "@/content/site";
 
 function ServiceCard({ title, text, image, alt }: Service) {
   return (
@@ -49,6 +49,16 @@ export function Services() {
             </BlurFade>
           ))}
         </div>
+        <BlurFade inView className="flex flex-col gap-4">
+          <h3 className="font-heading text-lg font-semibold">Alle Leistungen im Überblick</h3>
+          <ul className="flex flex-wrap gap-2">
+            {serviceList.map((item) => (
+              <li key={item} className="rounded-full border border-stone-200 bg-white px-3 py-1.5 text-sm text-stone-600">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </BlurFade>
       </Container>
     </section>
   );

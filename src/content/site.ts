@@ -15,7 +15,7 @@ export const contact = {
   area: `${town} und Umgebung`,
 };
 
-export const serviceArea = ["Jestetten", "Klettgau", "Waldshut-Tiengen", "Singen"];
+export const serviceArea = ["Jestetten", "Klettgau", "Waldshut-Tiengen", "Singen", "Konstanz"];
 
 export const telHref = `tel:${contact.phone.replace(/\s/g, "")}`;
 export const mailHref = `mailto:${contact.email}`;
@@ -46,34 +46,61 @@ export interface Service extends TextItem {
 export const services: Service[] = [
   {
     title: "Trockenbau",
-    text: "Trennwände, abgehängte Decken, Vorsatzschalen und Innenausbau mit Gipskarton, inklusive Spachtelarbeiten.",
+    text: "Trennwände, abgehängte Decken, Akustikdecken, Schachtwände und Vorsatzschalen aus Gipskarton, inklusive Spachtelarbeiten.",
     image: "/services/trockenbau.jpg",
     alt: "Gipskartonplatte wird an ein Metallständerwerk geschraubt",
   },
   {
     title: "Bodenverlegung",
-    text: "Laminat, Vinyl und PVC fachgerecht verlegt, vom vorbereiteten Untergrund bis zur Sockelleiste.",
+    text: "Bodenbeläge wie Laminat, Vinyl, PVC und Teppichboden fachgerecht verlegt, vom vorbereiteten Untergrund bis zur Sockelleiste.",
     image: "/services/boden.jpg",
     alt: "Handwerker verlegt Laminat in einem Wohnraum",
   },
   {
     title: "Tapezieren mit Raufaser",
-    text: "Raufasertapete faltenfrei tapeziert und auf Wunsch direkt gestrichen.",
+    text: "Raufasertapete faltenfrei tapeziert, Wände und Decken gestrichen. Malerarbeiten aus einer Hand.",
     image: "/services/tapezieren.jpg",
     alt: "Handwerker tapeziert eine Wand mit Raufaser",
   },
   {
     title: "Renovierung",
-    text: "Renovierung, Sanierung und Modernisierung von Wohnungen und Häusern, auch im Altbau.",
+    text: "Wohnungsrenovierung, Sanierung und Modernisierung von Wohnungen und Häusern, auch Altbausanierung.",
     image: "/services/renovierung.jpg",
     alt: "Frisch renovierter, heller Wohnraum",
   },
   {
     title: "Brandschutz",
-    text: "Brandschutzwände und -decken von F30 bis F90 nach zugelassenem Herstellersystem, mit Übereinstimmungserklärung.",
+    text: "Feuerhemmende Brandschutzwände und Brandschutzdecken in F30, F60 und F90 nach zugelassenem Herstellersystem, mit Übereinstimmungserklärung.",
     image: "/services/brandschutz.jpg",
     alt: "Montage von Brandschutzplatten an einer Trockenbauwand",
   },
+];
+
+export const serviceList = [
+  "Trockenbau",
+  "Innenausbau",
+  "Gipskartonarbeiten",
+  "Trennwände",
+  "Abgehängte Decken",
+  "Akustikdecken",
+  "Schachtwände",
+  "Vorsatzschalen",
+  "Spachtelarbeiten",
+  "Brandschutzwände",
+  "Brandschutzdecken",
+  "F30 / F60 / F90 Konstruktionen",
+  "Bodenverlegung",
+  "Laminat",
+  "Vinylboden",
+  "PVC-Boden",
+  "Teppichboden",
+  "Raufasertapete",
+  "Tapezierarbeiten",
+  "Malerarbeiten",
+  "Renovierung",
+  "Sanierung",
+  "Wohnungsmodernisierung",
+  "Altbausanierung",
 ];
 
 export const keywords = [

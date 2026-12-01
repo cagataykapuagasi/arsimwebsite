@@ -1,4 +1,4 @@
-import { contact, serviceArea, services, siteUrl, telHref } from "@/content/site";
+import { contact, serviceArea, serviceList, siteUrl, telHref } from "@/content/site";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -17,7 +17,7 @@ const jsonLd = {
     addressCountry: "DE",
   },
   areaServed: serviceArea.map((name) => ({ "@type": "City", name })),
-  knowsAbout: services.map((service) => service.title),
+  knowsAbout: serviceList,
 };
 
 export function StructuredData() {
