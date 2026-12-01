@@ -9,8 +9,7 @@ export function About() {
         <SectionHead eyebrow="Über uns" title="Handwerk, auf das Sie sich verlassen können" />
         <BlurFade inView delay={0.1}>
           <p className="text-base leading-relaxed text-stone-600 sm:text-lg">
-            Als Trockenbauer, Bodenleger und Maler sind wir Ihr Ansprechpartner für Innenausbau und
-            Renovierung. Zuverlässige Handwerksarbeit, saubere Ausführung und persönliche Betreuung. Wir legen Wert auf
+            Als Trockenbauer und Bodenleger sind wir Ihr Ansprechpartner für den Innenausbau. Zuverlässige Handwerksarbeit, saubere Ausführung und persönliche Betreuung. Wir legen Wert auf
             Qualität, faire Preise und eine ordentliche Umsetzung Ihrer Wünsche, vom ersten Gespräch bis zur
             Übergabe.
           </p>

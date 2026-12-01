@@ -37,9 +37,14 @@ export function Services() {
     <section id="leistungen">
       <Container className="flex flex-col gap-10 py-16 md:gap-12 md:py-24">
         <SectionHead eyebrow="Leistungen" title="Was wir für Sie tun" />
-        <div className="grid gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-3 lg:gap-6">
+        <div className="grid gap-4 sm:grid-cols-4 md:gap-5 lg:grid-cols-6 lg:gap-6">
           {services.map((service, i) => (
-            <BlurFade key={service.title} inView delay={0.1 * i} className="h-full">
+            <BlurFade
+              key={service.title}
+              inView
+              delay={0.1 * i}
+              className="h-full sm:col-span-2 sm:last:odd:col-start-2 lg:last:odd:col-start-auto lg:nth-4:col-start-2"
+            >
               <ServiceCard {...service} />
             </BlurFade>
           ))}

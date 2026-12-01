@@ -58,15 +58,9 @@ export const services: Service[] = [
   },
   {
     title: "Tapezieren mit Raufaser",
-    text: "Raufasertapete faltenfrei tapeziert, Wände und Decken gestrichen. Malerarbeiten aus einer Hand.",
+    text: "Raufasertapete faltenfrei und sauber tapeziert, vom vorbereiteten Untergrund bis zur fertigen Wand.",
     image: "/services/tapezieren.jpg",
     alt: "Handwerker tapeziert eine Wand mit Raufaser",
-  },
-  {
-    title: "Renovierung",
-    text: "Wohnungsrenovierung, Sanierung und Modernisierung von Wohnungen und Häusern, auch Altbausanierung.",
-    image: "/services/renovierung.jpg",
-    alt: "Frisch renovierter, heller Wohnraum",
   },
   {
     title: "Brandschutz",
@@ -113,7 +107,6 @@ export const keywords = [
   "Trockenbau",
   "Bodenverlegung",
   "Raufasertapete",
-  "Renovierung",
   "Brandschutz F30 bis F90",
   "Saubere Ausführung",
   "Faire Preise",

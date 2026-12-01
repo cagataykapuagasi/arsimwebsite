@@ -21,8 +21,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Shala Trockenbau – Trockenbau, Brandschutz, Bodenverlegung & Renovierung in Jestetten",
-  description: "Trockenbau, Brandschutz F30–F90, Bodenverlegung, Tapezierarbeiten und Renovierung in Jestetten, Klettgau, Waldshut-Tiengen, Singen und Konstanz. Saubere Arbeit zu fairen Preisen. Jetzt bei Shala Trockenbau anfragen.",
+  title: "Shala Trockenbau – Trockenbau, Brandschutz & Bodenverlegung in Jestetten",
+  description: "Trockenbau, Brandschutz F30–F90, Bodenverlegung und Raufasertapete in Jestetten, Klettgau, Waldshut-Tiengen, Singen und Konstanz. Saubere Arbeit zu fairen Preisen. Jetzt bei Shala Trockenbau anfragen.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
