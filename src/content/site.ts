@@ -74,6 +74,12 @@ export const services: Service[] = [
     image: "/services/brandschutz.jpg",
     alt: "Montage von Brandschutzplatten an einer Trockenbauwand",
   },
+  {
+    title: "Spachteltechnik & Wanddesign",
+    text: "Dekorative Spachteltechniken für Wände und Decken: Betonoptik, Struktur- und Effektoberflächen, Akzentwände und glatte, hochwertige Oberflächen.",
+    image: "/services/spachteltechnik.jpg",
+    alt: "Handwerker trägt Spachtelputz in Betonoptik an einer Akzentwand auf",
+  },
 ];
 
 export const serviceList = [
@@ -95,6 +101,11 @@ export const serviceList = [
   "PVC-Boden",
   "Teppichboden",
   "Raufasertapete",
+  "Dekorative Spachteltechnik",
+  "Betonoptik",
+  "Struktur- und Effektoberflächen",
+  "Wand- und Deckengestaltung",
+  "Akzentwände",
   "Wohnungsmodernisierung",
 ];
 
