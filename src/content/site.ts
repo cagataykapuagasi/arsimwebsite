@@ -95,12 +95,7 @@ export const serviceList = [
   "PVC-Boden",
   "Teppichboden",
   "Raufasertapete",
-  "Tapezierarbeiten",
-  "Malerarbeiten",
-  "Renovierung",
-  "Sanierung",
   "Wohnungsmodernisierung",
-  "Altbausanierung",
 ];
 
 export const keywords = [
