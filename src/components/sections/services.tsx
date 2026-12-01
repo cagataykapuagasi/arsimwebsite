@@ -19,7 +19,7 @@ function ServiceCard({ title, text, image, alt }: Service) {
             src={image}
             alt={alt}
             fill
-            sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+            sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             className="object-cover"
           />
         </div>
@@ -37,7 +37,7 @@ export function Services() {
     <section id="leistungen">
       <Container className="flex flex-col gap-10 py-16 md:gap-12 md:py-24">
         <SectionHead eyebrow="Leistungen" title="Was wir für Sie tun" />
-        <div className="grid gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-4 lg:gap-6">
+        <div className="grid gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-3 lg:gap-6">
           {services.map((service, i) => (
             <BlurFade key={service.title} inView delay={0.1 * i} className="h-full">
               <ServiceCard {...service} />

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Geist, Geist_Mono } from "next/font/google";
 import { SmoothScroll } from "@/components/layout/smooth-scroll";
+import { siteUrl } from "@/content/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -19,8 +20,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shala Trockenbau – Trockenbau, Bodenverlegung & Tapezieren in Jestetten",
-  description: "Trockenbau, Bodenverlegung, Tapezierarbeiten und Renovierung in Jestetten und Umgebung. Saubere Arbeit zu fairen Preisen. Jetzt bei Shala Trockenbau anfragen.",
+  metadataBase: new URL(siteUrl),
+  title: "Shala Trockenbau – Trockenbau, Brandschutz, Bodenverlegung & Renovierung in Jestetten",
+  description: "Trockenbau, Brandschutz F30–F90, Bodenverlegung, Tapezierarbeiten und Renovierung in Jestetten, Klettgau, Waldshut-Tiengen und Singen. Saubere Arbeit zu fairen Preisen. Jetzt bei Shala Trockenbau anfragen.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

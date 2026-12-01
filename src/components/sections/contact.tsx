@@ -3,7 +3,7 @@ import { Container } from "@/components/layout/container";
 import { SectionHead } from "@/components/sections/section-head";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { ShineBorder } from "@/components/ui/shine-border";
-import { contact, mailHref, telHref, whatsappHref } from "@/content/site";
+import { contact, mailHref, serviceArea, telHref, whatsappHref } from "@/content/site";
 
 function ContactRow({ label, children }: { label: string; children: ReactNode }) {
   return (
@@ -56,6 +56,7 @@ export function Contact() {
               <ContactRow label="Adresse">
                 {contact.street}, {contact.city}
               </ContactRow>
+              <ContactRow label="Einsatzgebiet">{serviceArea.join(", ")}</ContactRow>
             </dl>
           </div>
         </BlurFade>

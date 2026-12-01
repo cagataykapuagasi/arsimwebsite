@@ -59,7 +59,7 @@ export function Hero() {
             Saubere Arbeit. <span className="text-brand">Faire Preise.</span>
           </h1>
           <p data-hero-fade className="max-w-md text-base text-stone-600 sm:text-lg">
-            Ihr Handwerksbetrieb in {contact.area} für Trockenbau, Bodenverlegung, Tapezierarbeiten und Renovierung. Persönlich betreut, direkt vom Fachmann.
+            Ihr Handwerksbetrieb in {contact.area} für Trockenbau, Brandschutz, Bodenverlegung, Tapezierarbeiten und Renovierung. Persönlich betreut, direkt vom Fachmann.
           </p>
           <div
             data-hero-fade
